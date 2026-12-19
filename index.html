@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>digital wardrobe</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1> Digital Wardrobe!</h1>
+    <p>Outfit Studio</p>
+    <nav>
+        <a href="#outfit-preview">Outfit Generator</a>
+        <a href="#wardrobe">Wardrobe</a>
+    </nav>
+    </header>
+
+    <main>
+        <section id="outfit-preview">
+            <h2>Outfit Preview</h2>
+            <p id="outfit-message">next look appears here.</p>
+
+            <div id="outfit-items" hidden>
+            <div class="upper-row">
+                <img id="outfit-upper"  alt="generated top" width="180">
+                <img id="outfit-accessory"  alt="generated accessory" width="180">
+            </div>
+
+            
+            <label>
+                <input id="lock-upper" type="checkbox">
+                keep top/jacket fixed
+            </label>
+
+            <label>
+                <input id="lock-accessory" type="checkbox">
+                keep accessory fixed
+            </label>
+            
+            <img id="outfit-bottom"  alt="generated bottom" width="180">
+
+            <label>
+                <input id="lock-bottoms" type="checkbox">
+                keep bottoms fixed
+            </label>
+
+            <img id="outfit-shoes"  alt="generated shoes" width="180">
+
+            <label>
+                <input id="lock-shoes" type="checkbox">
+                keep shoes fixed
+            </label>
+            </div>
+            
+            
+
+            <label  for="occasion">Choose an occasion</label>
+            <select id="occasion">
+                <option value="college">College</option>
+                <option value="casual">Casual</option>
+                <option value="fancy">Fancy</option>
+            </select>
+
+            <button id="generate-button" type="button">Generate</button>
+            <button id="customize-button" type="button" hidden>Dress me</button>
+            <button id="save-outfit-button" type="button">Save Outfit</button>
+
+            <div id="custom-controls" hidden>
+                <label for="change-category">Change your fit: </label>
+                <select id="change-category">
+                    <option value="upper">top or jacket</option>
+                    <option value="bottoms">bottom</option>
+                    <option value="shoes">shoes</option>
+                    <option value="accessories">accessory</option>
+                </select>
+                <button id="shuffle-button" type="button">change item</button>
+            </div>
+        </section>
+
+        <section id="saved-outfits">
+            <h2>saved fits</h2>
+            <p>favourite looks: </p>
+            <div id="saved-outfits-list"></div>
+        </section>
+
+        <section id="wardrobe">
+            <h2>Wardrobe</h2>
+            <p>The Clothing Collection</p>
+
+            <div id="wardrobe-list"></div>
+
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
